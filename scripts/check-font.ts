@@ -9,7 +9,7 @@ for (const arg of process.argv.slice(2)) {
   const report = new ConjunctChecker(readFileSync(path), Number(index)).report(conjuncts.conjuncts);
   const failed = report.results.filter((r) => !r.ok);
   console.log(
-    `${report.name}: score ${(report.score * 100).toFixed(2)}%, ${report.formed}/${report.total} formed, ` +
+    `${report.name}: score ${(report.score * 100).toFixed(2)}%, ${report.formed}/${report.total} conjuncts, ${report.halfForms} half forms, ` +
       `missing ${report.missing.length} basic chars; failed: ${failed.slice(0, 25).map((r) => r.text).join(" ")}`,
   );
 }

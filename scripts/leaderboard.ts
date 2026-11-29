@@ -21,6 +21,7 @@ type Entry = {
   license?: string;
   score: number;
   formed: number;
+  halfForms: number;
   total: number;
   missing: string[];
   failed: { text: string; reason: string }[];
@@ -69,6 +70,7 @@ function entry(report: FontReport, family: string, extra: Partial<Entry>): Entry
     ...extra,
     score: Number(report.score.toFixed(6)),
     formed: report.formed,
+    halfForms: report.halfForms,
     total: report.total,
     missing: report.missing,
     failed: report.results.filter((r) => !r.ok).map((r) => ({ text: r.text, reason: r.reason! })),

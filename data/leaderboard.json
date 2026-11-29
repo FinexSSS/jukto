@@ -3,157 +3,168 @@
  "conjuncts": 335,
  "entries": [
   {
-   "family": "Anek Bangla",
-   "source": "Google Fonts",
-   "url": "https://fonts.google.com/specimen/Anek+Bangla",
-   "category": "Sans Serif",
-   "license": "OFL",
-   "score": 1,
-   "formed": 335,
-   "total": 335,
-   "missing": [],
-   "failed": []
-  },
-  {
-   "family": "Atma",
-   "source": "Google Fonts",
-   "url": "https://fonts.google.com/specimen/Atma",
-   "category": "Display",
-   "license": "OFL",
-   "score": 1,
-   "formed": 335,
-   "total": 335,
-   "missing": [],
-   "failed": []
-  },
-  {
-   "family": "Baloo Da 2",
-   "source": "Google Fonts",
-   "url": "https://fonts.google.com/specimen/Baloo+Da+2",
-   "category": "Display",
-   "license": "OFL",
-   "score": 1,
-   "formed": 335,
-   "total": 335,
-   "missing": [],
-   "failed": []
-  },
-  {
-   "family": "Galada",
-   "source": "Google Fonts",
-   "url": "https://fonts.google.com/specimen/Galada",
-   "category": "Display",
-   "license": "OFL",
-   "score": 1,
-   "formed": 335,
-   "total": 335,
-   "missing": [],
-   "failed": []
-  },
-  {
-   "family": "Hind Siliguri",
-   "source": "Google Fonts",
-   "url": "https://fonts.google.com/specimen/Hind+Siliguri",
-   "category": "Sans Serif",
-   "license": "OFL",
-   "score": 1,
-   "formed": 335,
-   "total": 335,
-   "missing": [],
-   "failed": []
-  },
-  {
    "family": "Kalpurush",
    "source": "Installed font (scored locally)",
-   "score": 1,
-   "formed": 335,
+   "score": 0.999945,
+   "formed": 317,
+   "halfForms": 18,
    "total": 335,
    "missing": [],
-   "failed": []
-  },
-  {
-   "family": "Alkatra",
-   "source": "Google Fonts",
-   "url": "https://fonts.google.com/specimen/Alkatra",
-   "category": "Display",
-   "license": "OFL",
-   "score": 0.999996,
-   "formed": 334,
-   "total": 335,
-   "missing": [
-    "৳"
-   ],
    "failed": [
     {
-     "text": "ড়্গ",
-     "reason": "visible-hasanta"
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "half-form"
     }
    ]
   },
   {
    "family": "Siyam Rupali",
    "source": "Installed font (scored locally)",
-   "score": 0.999996,
-   "formed": 334,
+   "score": 0.999942,
+   "formed": 317,
+   "halfForms": 17,
    "total": 335,
    "missing": [],
    "failed": [
+    {
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
     {
      "text": "ড়্গ",
-     "reason": "visible-hasanta"
-    }
-   ]
-  },
-  {
-   "family": "Mina",
-   "source": "Google Fonts",
-   "url": "https://fonts.google.com/specimen/Mina",
-   "category": "Sans Serif",
-   "license": "OFL",
-   "score": 0.999752,
-   "formed": 325,
-   "total": 335,
-   "missing": [],
-   "failed": [
-    {
-     "text": "ত্স",
-     "reason": "visible-hasanta"
-    },
-    {
-     "text": "ত্প",
-     "reason": "visible-hasanta"
-    },
-    {
-     "text": "ত্ক",
-     "reason": "visible-hasanta"
-    },
-    {
-     "text": "ত্ক্ষ",
      "reason": "visible-hasanta"
     },
     {
      "text": "ফ্ফ",
-     "reason": "visible-hasanta"
+     "reason": "half-form"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
     },
     {
      "text": "হ্জ",
-     "reason": "visible-hasanta"
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
     },
     {
      "text": "ম্ত্শ",
-     "reason": "visible-hasanta"
+     "reason": "half-form"
     },
     {
      "text": "থ্থ",
-     "reason": "visible-hasanta"
-    },
-    {
-     "text": "ত্শ",
-     "reason": "visible-hasanta"
-    },
-    {
-     "text": "ত্ভ",
-     "reason": "visible-hasanta"
+     "reason": "half-form"
     }
    ]
   },
@@ -165,6 +176,7 @@
    "license": "OFL",
    "score": 0.999716,
    "formed": 314,
+   "halfForms": 0,
    "total": 335,
    "missing": [],
    "failed": [
@@ -262,6 +274,7 @@
    "license": "OFL",
    "score": 0.999716,
    "formed": 314,
+   "halfForms": 0,
    "total": 335,
    "missing": [],
    "failed": [
@@ -352,6 +365,324 @@
    ]
   },
   {
+   "family": "Anek Bangla",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Anek+Bangla",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 0.999714,
+   "formed": 312,
+   "halfForms": 23,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্প",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "half-form"
+    }
+   ]
+  },
+  {
+   "family": "Baloo Da 2",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Baloo+Da+2",
+   "category": "Display",
+   "license": "OFL",
+   "score": 0.999714,
+   "formed": 312,
+   "halfForms": 23,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্প",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "half-form"
+    }
+   ]
+  },
+  {
+   "family": "Mina",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Mina",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 0.999705,
+   "formed": 312,
+   "halfForms": 13,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
    "family": "Google Sans",
    "source": "Google Fonts",
    "url": "https://fonts.google.com/specimen/Google+Sans",
@@ -359,6 +690,7 @@
    "license": "OFL",
    "score": 0.99971,
    "formed": 311,
+   "halfForms": 0,
    "total": 335,
    "missing": [],
    "failed": [
@@ -461,6 +793,352 @@
    ]
   },
   {
+   "family": "Atma",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Atma",
+   "category": "Display",
+   "license": "OFL",
+   "score": 0.999695,
+   "formed": 310,
+   "halfForms": 25,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্প",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ণ্ন",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ড়্গ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "শ্ত",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "half-form"
+    }
+   ]
+  },
+  {
+   "family": "Galada",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Galada",
+   "category": "Display",
+   "license": "OFL",
+   "score": 0.999695,
+   "formed": 310,
+   "halfForms": 25,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্প",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ণ্ন",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "ড়্গ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "শ্ত",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "half-form"
+    }
+   ]
+  },
+  {
+   "family": "Hind Siliguri",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Hind+Siliguri",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 0.999692,
+   "formed": 309,
+   "halfForms": 0,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ণ্ন",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ত্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "গ্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ব্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ঙ্ক্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্স্ট",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
    "family": "Tiro Bangla",
    "source": "Google Fonts",
    "url": "https://fonts.google.com/specimen/Tiro+Bangla",
@@ -468,6 +1146,7 @@
    "license": "OFL",
    "score": 0.999685,
    "formed": 308,
+   "halfForms": 0,
    "total": 335,
    "missing": [],
    "failed": [
@@ -586,6 +1265,7 @@
    "source": "Installed font (scored locally)",
    "score": 0.999599,
    "formed": 303,
+   "halfForms": 0,
    "total": 335,
    "missing": [],
    "failed": [
@@ -716,6 +1396,206 @@
     {
      "text": "প্ব",
      "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Alkatra",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Alkatra",
+   "category": "Display",
+   "license": "OFL",
+   "score": 0.94633,
+   "formed": 289,
+   "halfForms": 44,
+   "total": 335,
+   "missing": [
+    "৳"
+   ],
+   "failed": [
+    {
+     "text": "স্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "শ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "দ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ধ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "জ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ত্ব",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ব্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্দ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "জ্জ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্প",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "চ্ছ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ত্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ক্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "half-form"
+    },
+    {
+     "text": "থ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ড়্গ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "half-form"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "half-form"
+    },
+    {
+     "text": "গ্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ব্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্স",
+     "reason": "half-form"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ণ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "দ্দ্ব",
+     "reason": "half-form"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "half-form"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "half-form"
+    },
+    {
+     "text": "প্ব",
+     "reason": "half-form"
     }
    ]
   }
