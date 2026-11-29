@@ -4,6 +4,8 @@ Checks which Bangla conjuncts (যুক্তাক্ষর) a font renders, u
 Chrome, Firefox and Android, and compares the Bangla fonts people actually use. Runs in the
 browser (fonts are never uploaded) or from the command line.
 
+**Live:** https://finexsss.github.io/jukto/
+
 ![jukto checking Hind Siliguri, with the font leaderboard below](docs/screenshot.jpg)
 
 ## Why
