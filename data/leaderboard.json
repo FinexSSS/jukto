@@ -1,0 +1,723 @@
+{
+ "generated": "2026-11-29",
+ "conjuncts": 335,
+ "entries": [
+  {
+   "family": "Anek Bangla",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Anek+Bangla",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 1,
+   "formed": 335,
+   "total": 335,
+   "missing": [],
+   "failed": []
+  },
+  {
+   "family": "Atma",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Atma",
+   "category": "Display",
+   "license": "OFL",
+   "score": 1,
+   "formed": 335,
+   "total": 335,
+   "missing": [],
+   "failed": []
+  },
+  {
+   "family": "Baloo Da 2",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Baloo+Da+2",
+   "category": "Display",
+   "license": "OFL",
+   "score": 1,
+   "formed": 335,
+   "total": 335,
+   "missing": [],
+   "failed": []
+  },
+  {
+   "family": "Galada",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Galada",
+   "category": "Display",
+   "license": "OFL",
+   "score": 1,
+   "formed": 335,
+   "total": 335,
+   "missing": [],
+   "failed": []
+  },
+  {
+   "family": "Hind Siliguri",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Hind+Siliguri",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 1,
+   "formed": 335,
+   "total": 335,
+   "missing": [],
+   "failed": []
+  },
+  {
+   "family": "Kalpurush",
+   "source": "Installed font (scored locally)",
+   "score": 1,
+   "formed": 335,
+   "total": 335,
+   "missing": [],
+   "failed": []
+  },
+  {
+   "family": "Alkatra",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Alkatra",
+   "category": "Display",
+   "license": "OFL",
+   "score": 0.999996,
+   "formed": 334,
+   "total": 335,
+   "missing": [
+    "৳"
+   ],
+   "failed": [
+    {
+     "text": "ড়্গ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Siyam Rupali",
+   "source": "Installed font (scored locally)",
+   "score": 0.999996,
+   "formed": 334,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ড়্গ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Mina",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Mina",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 0.999752,
+   "formed": 325,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Noto Sans Bengali",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Noto+Sans+Bengali",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 0.999716,
+   "formed": 314,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ত্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "গ্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ব্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ঙ্ক্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Noto Serif Bengali",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Noto+Serif+Bengali",
+   "category": "Serif",
+   "license": "OFL",
+   "score": 0.999716,
+   "formed": 314,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ত্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "গ্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ব্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ঙ্ক্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Google Sans",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Google+Sans",
+   "category": "Sans Serif",
+   "license": "OFL",
+   "score": 0.99971,
+   "formed": 311,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ত্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্য়",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "গ্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ব্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ঙ্ক্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্স্ট",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Tiro Bangla",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/specimen/Tiro+Bangla",
+   "category": "Serif",
+   "license": "OFL",
+   "score": 0.999685,
+   "formed": 308,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ণ্ন",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ত্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "গ্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ব্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ঙ্ক্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ক্ল",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্স্ট",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    }
+   ]
+  },
+  {
+   "family": "Nirmala UI",
+   "source": "Installed font (scored locally)",
+   "score": 0.999599,
+   "formed": 303,
+   "total": 335,
+   "missing": [],
+   "failed": [
+    {
+     "text": "ত্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্প",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ভ্ল",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্ট্র",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ণ্ন",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ক্ষ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্ক",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্ড্র",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ব্র",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ফ্ফ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ত্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্হ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্চ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "হ্জ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "গ্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্ভ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ল্দ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ব্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্স",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ঠ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ঙ্ক্ত",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ম্ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "স্ক্ল",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ন্স্ট",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "থ্থ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্শ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "ত্ভ",
+     "reason": "visible-hasanta"
+    },
+    {
+     "text": "প্ব",
+     "reason": "visible-hasanta"
+    }
+   ]
+  }
+ ]
+}
